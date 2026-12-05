@@ -3,11 +3,11 @@
     "inir": {
       "flake": false,
       "locked": {
-        "lastModified": 1794594781,
-        "narHash": "sha256-VryCa7VTiCaCJeQfx2G2kntrwL5/Brm+xgroplRlmpk=",
+        "lastModified": 1796464029,
+        "narHash": "sha256-exSo+VkTt8DnlRmyyaCttnI+pcTDem90PkpJ7x5q09c=",
         "owner": "snowarch",
         "repo": "inir",
-        "rev": "28365436c2a00d083d29503aacfc0b5b321d67c6",
+        "rev": "496f1a22343da9b2b9927a65b1b850eb8eacb74d",
         "type": "github"
       },
       "original": {
